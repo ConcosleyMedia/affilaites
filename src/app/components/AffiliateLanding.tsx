@@ -43,10 +43,11 @@ const T = {
     calc_tag: "Your Earnings",
     calc_h: "What could you make?",
     calc_title: "Earnings Calculator",
-    calc_sub: "How many people click your bio link per day?",
-    calc_label: "Daily bio link clicks",
-    calc_hint: "Not sure? Most 10-50K accounts get 20-100 bio link clicks/day. Check your link-in-bio analytics.",
+    calc_sub: "How many views do you get per day?",
+    calc_label: "Daily views",
+    calc_hint: "Not sure? Check your analytics dashboard. Most 10-50K accounts get 3K-20K views/day.",
     calc_funnel: "Monthly funnel",
+    calc_views: "Views",
     calc_clicks: "Clicks",
     calc_trials: "Trials",
     calc_subs: "Paid subs",
@@ -128,10 +129,11 @@ const T = {
     calc_tag: "Tus Ganancias",
     calc_h: "¿Cuánto podrías ganar?",
     calc_title: "Calculadora de Ganancias",
-    calc_sub: "¿Cuántas personas hacen clic en tu bio por día?",
-    calc_label: "Clics diarios en bio",
-    calc_hint: "¿No estás seguro? La mayoría de cuentas de 10-50K reciben 20-100 clics/día.",
+    calc_sub: "¿Cuántas vistas recibes por día?",
+    calc_label: "Vistas diarias",
+    calc_hint: "¿No estás seguro? Revisa tu panel de analíticas. La mayoría de cuentas de 10-50K reciben 3K-20K vistas/día.",
     calc_funnel: "Embudo mensual",
+    calc_views: "Vistas",
     calc_clicks: "Clics",
     calc_trials: "Pruebas",
     calc_subs: "Suscriptores",
@@ -202,9 +204,9 @@ const T = {
     partners_sub: "De dicas de estudo a psicologia — todo nicho converte.",
     filter_all: "Todos", mo_earnings: "/mês ganhos", clicks_wk: "cliques/semana",
     calc_tag: "Seus Ganhos", calc_h: "Quanto você poderia ganhar?",
-    calc_title: "Calculadora de Ganhos", calc_sub: "Quantas pessoas clicam no seu link por dia?",
-    calc_label: "Cliques diários na bio", calc_hint: "Não tem certeza? A maioria das contas de 10-50K recebe 20-100 cliques/dia.",
-    calc_funnel: "Funil mensal", calc_clicks: "Cliques", calc_trials: "Testes", calc_subs: "Assinantes",
+    calc_title: "Calculadora de Ganhos", calc_sub: "Quantas visualizações você recebe por dia?",
+    calc_label: "Visualizações diárias", calc_hint: "Não tem certeza? Verifique suas analíticas. A maioria das contas de 10-50K recebe 3K-20K visualizações/dia.",
+    calc_funnel: "Funil mensal", calc_views: "Visualizações", calc_clicks: "Cliques", calc_trials: "Testes", calc_subs: "Assinantes",
     calc_payout: "Seu pagamento mensal estimado", calc_fine: "50% comissão · pago mensalmente · $9.99/sem média",
     get_tag: "O que você recebe", get_h: "Tratamos parceiros como clientes.",
     get1_t: "Página Personalizada", get1_d: "Seu nome, suas cores, seu logo. Sua audiência vê sua marca.",
@@ -264,9 +266,9 @@ const T = {
     partners_sub: "Des tips d'étude à la psychologie — chaque niche convertit.",
     filter_all: "Tous", mo_earnings: "/mois gains", clicks_wk: "clics/semaine",
     calc_tag: "Vos Gains", calc_h: "Combien pourriez-vous gagner ?",
-    calc_title: "Calculateur de Gains", calc_sub: "Combien de personnes cliquent sur votre lien par jour ?",
-    calc_label: "Clics quotidiens bio", calc_hint: "Pas sûr ? La plupart des comptes 10-50K reçoivent 20-100 clics/jour.",
-    calc_funnel: "Entonnoir mensuel", calc_clicks: "Clics", calc_trials: "Essais", calc_subs: "Abonnés",
+    calc_title: "Calculateur de Gains", calc_sub: "Combien de vues recevez-vous par jour ?",
+    calc_label: "Vues quotidiennes", calc_hint: "Pas sûr ? Vérifiez vos analytiques. La plupart des comptes 10-50K reçoivent 3K-20K vues/jour.",
+    calc_funnel: "Entonnoir mensuel", calc_views: "Vues", calc_clicks: "Clics", calc_trials: "Essais", calc_subs: "Abonnés",
     calc_payout: "Votre paiement mensuel estimé", calc_fine: "50% commission · paiement mensuel · $9.99/sem moyenne",
     get_tag: "Ce que vous recevez", get_h: "On traite nos partenaires comme des clients.",
     get1_t: "Page Personnalisée", get1_d: "Votre nom, vos couleurs, votre logo. Votre audience voit votre marque.",
@@ -326,9 +328,9 @@ const T = {
     partners_sub: "Von Lerntipps bis Psychologie — jede Nische konvertiert.",
     filter_all: "Alle", mo_earnings: "/Monat Verdienst", clicks_wk: "Klicks/Woche",
     calc_tag: "Dein Verdienst", calc_h: "Was könntest du verdienen?",
-    calc_title: "Verdienstrechner", calc_sub: "Wie viele Leute klicken täglich auf deinen Bio-Link?",
-    calc_label: "Tägliche Bio-Link-Klicks", calc_hint: "Nicht sicher? Die meisten 10-50K Accounts bekommen 20-100 Klicks/Tag.",
-    calc_funnel: "Monatlicher Funnel", calc_clicks: "Klicks", calc_trials: "Trials", calc_subs: "Abonnenten",
+    calc_title: "Verdienstrechner", calc_sub: "Wie viele Aufrufe bekommst du pro Tag?",
+    calc_label: "Tägliche Aufrufe", calc_hint: "Nicht sicher? Prüfe deine Analytik. Die meisten 10-50K Accounts bekommen 3K-20K Aufrufe/Tag.",
+    calc_funnel: "Monatlicher Funnel", calc_views: "Aufrufe", calc_clicks: "Klicks", calc_trials: "Trials", calc_subs: "Abonnenten",
     calc_payout: "Deine geschätzte monatliche Auszahlung", calc_fine: "50% Provision · monatlich · $9,99/Wo Durchschnitt",
     get_tag: "Was du bekommst", get_h: "Wir behandeln Partner wie Kunden.",
     get1_t: "Individuelle Seite", get1_d: "Dein Name, deine Farben, dein Logo. Dein Publikum sieht deine Marke.",
@@ -388,9 +390,9 @@ const T = {
     partners_sub: "स्टडी टिप्स से साइकोलॉजी तक — हर नीच कन्वर्ट करता है।",
     filter_all: "सभी", mo_earnings: "/महीना कमाई", clicks_wk: "क्लिक्स/हफ्ता",
     calc_tag: "आपकी कमाई", calc_h: "आप कितना कमा सकते हैं?",
-    calc_title: "कमाई कैलकुलेटर", calc_sub: "रोज़ कितने लोग आपके बायो लिंक पर क्लिक करते हैं?",
-    calc_label: "डेली बायो लिंक क्लिक्स", calc_hint: "पता नहीं? 10-50K अकाउंट्स को आमतौर पर 20-100 क्लिक्स/दिन मिलते हैं।",
-    calc_funnel: "मंथली फनल", calc_clicks: "क्लिक्स", calc_trials: "ट्रायल्स", calc_subs: "सब्सक्राइबर्स",
+    calc_title: "कमाई कैलकुलेटर", calc_sub: "आपको रोज़ कितने व्यूज़ मिलते हैं?",
+    calc_label: "डेली व्यूज़", calc_hint: "पता नहीं? अपनी एनालिटिक्स चेक करें। 10-50K अकाउंट्स को आमतौर पर 3K-20K व्यूज़/दिन मिलते हैं।",
+    calc_funnel: "मंथली फनल", calc_views: "व्यूज़", calc_clicks: "क्लिक्स", calc_trials: "ट्रायल्स", calc_subs: "सब्सक्राइबर्स",
     calc_payout: "आपका अनुमानित मंथली पेआउट", calc_fine: "50% कमीशन · मंथली भुगतान · $9.99/हफ्ता औसत",
     get_tag: "आपको क्या मिलता है", get_h: "हम पार्टनर्स को क्लाइंट्स की तरह ट्रीट करते हैं।",
     get1_t: "कस्टम ब्रांडेड पेज", get1_d: "आपका नाम, आपके रंग, आपका लोगो।",
@@ -450,9 +452,9 @@ const T = {
     partners_sub: "من نصائح الدراسة إلى علم النفس — كل مجال ينجح.",
     filter_all: "الكل", mo_earnings: "/شهر أرباح", clicks_wk: "نقرات/أسبوع",
     calc_tag: "أرباحك", calc_h: "كم يمكنك أن تكسب؟",
-    calc_title: "حاسبة الأرباح", calc_sub: "كم شخص ينقر على رابط البايو يومياً؟",
-    calc_label: "نقرات البايو اليومية", calc_hint: "غير متأكد؟ معظم الحسابات 10-50K تحصل على 20-100 نقرة/يوم.",
-    calc_funnel: "القمع الشهري", calc_clicks: "نقرات", calc_trials: "تجارب", calc_subs: "مشتركون",
+    calc_title: "حاسبة الأرباح", calc_sub: "كم مشاهدة تحصل عليها يومياً؟",
+    calc_label: "المشاهدات اليومية", calc_hint: "غير متأكد؟ تحقق من تحليلاتك. معظم الحسابات 10-50K تحصل على 3K-20K مشاهدة/يوم.",
+    calc_funnel: "القمع الشهري", calc_views: "مشاهدات", calc_clicks: "نقرات", calc_trials: "تجارب", calc_subs: "مشتركون",
     calc_payout: "دفعتك الشهرية المقدرة", calc_fine: "50% عمولة · دفع شهري · $9.99/أسبوع متوسط",
     get_tag: "ما تحصل عليه", get_h: "نعامل شركاءنا كعملاء.",
     get1_t: "صفحة مخصصة", get1_d: "اسمك، ألوانك، شعارك.",
@@ -512,7 +514,7 @@ const CREATORS = [
 const TIKTOK_URL = "https://www.tiktok.com/@YOUR_HANDLE";
 const INSTAGRAM_URL = "https://www.instagram.com/YOUR_HANDLE";
 const EMAIL_ADDRESS = "partners@nichepay.org";
-const DEMO_URL = "#";
+const DEMO_URL = "https://brainscores.org";
 
 function AnimatedNumber({ target, duration = 1200, prefix = "", suffix = "" }) {
   const [value, setValue] = useState(0);
@@ -588,12 +590,13 @@ function LangSwitcher({ lang, setLang }) {
 }
 
 function EarningsCalculator({ t }) {
-  const [dailyClicks, setDailyClicks] = useState(40);
-  const monthlyClicks = dailyClicks * 30;
+  const [dailyViews, setDailyViews] = useState(5000);
+  const monthlyViews = dailyViews * 30;
+  const monthlyClicks = Math.round(monthlyViews * 0.01);
   const monthlyTrials = Math.round(monthlyClicks * 0.025);
   const monthlySubs = Math.round(monthlyTrials * 0.20);
   const monthlyRevenue = Math.round(monthlySubs * 9.99 * 3.2 * 0.5);
-  const ticks = [10, 100, 250, 500, 1000];
+  const ticks = [1000, 10000, 50000, 100000, 500000];
 
   return (
     <div style={{ background: "linear-gradient(135deg, #0a0a0f 0%, #111118 100%)", border: "1px solid rgba(255,255,255,0.06)", borderRadius: 20, padding: "32px 28px", position: "relative", overflow: "hidden" }}>
@@ -603,19 +606,19 @@ function EarningsCalculator({ t }) {
       <div style={{ marginBottom: 32 }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 10 }}>
           <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 13, color: "rgba(255,255,255,0.5)", fontWeight: 500 }}>{t.calc_label}</span>
-          <span style={{ fontFamily: "'Instrument Sans', sans-serif", fontSize: 22, fontWeight: 700, color: "#10b981" }}>{dailyClicks}</span>
+          <span style={{ fontFamily: "'Instrument Sans', sans-serif", fontSize: 22, fontWeight: 700, color: "#10b981" }}>{dailyViews.toLocaleString()}</span>
         </div>
-        <input type="range" min={5} max={1000} step={5} value={dailyClicks} onChange={(e) => setDailyClicks(Number(e.target.value))}
-          style={{ width: "100%", height: 6, borderRadius: 3, background: `linear-gradient(to right, #10b981 ${((dailyClicks - 5) / 995) * 100}%, rgba(255,255,255,0.08) ${((dailyClicks - 5) / 995) * 100}%)`, WebkitAppearance: "none", appearance: "none", cursor: "pointer", outline: "none" }} />
+        <input type="range" min={1000} max={500000} step={1000} value={dailyViews} onChange={(e) => setDailyViews(Number(e.target.value))}
+          style={{ width: "100%", height: 6, borderRadius: 3, background: `linear-gradient(to right, #10b981 ${((dailyViews - 1000) / 499000) * 100}%, rgba(255,255,255,0.08) ${((dailyViews - 1000) / 499000) * 100}%)`, WebkitAppearance: "none", appearance: "none", cursor: "pointer", outline: "none" }} />
         <div style={{ display: "flex", justifyContent: "space-between", marginTop: 6 }}>
-          {ticks.map((v) => <span key={v} style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 10, color: "rgba(255,255,255,0.25)" }}>{v}</span>)}
+          {ticks.map((v) => <span key={v} style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 10, color: "rgba(255,255,255,0.25)" }}>{v >= 1000 ? (v / 1000) + "K" : v}</span>)}
         </div>
         <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 11, color: "rgba(255,255,255,0.25)", marginTop: 8, lineHeight: 1.5 }}>{t.calc_hint}</p>
       </div>
       <div style={{ marginBottom: 16 }}>
         <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 11, color: "rgba(255,255,255,0.3)", fontWeight: 600, textTransform: "uppercase", letterSpacing: 1, marginBottom: 10 }}>{t.calc_funnel}</div>
         <div style={{ display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
-          {[{ label: t.calc_clicks, value: monthlyClicks.toLocaleString(), color: "rgba(255,255,255,0.6)" }, { label: t.calc_trials, value: monthlyTrials.toLocaleString(), color: "#06b6d4" }, { label: t.calc_subs, value: monthlySubs.toLocaleString(), color: "#10b981" }].map((item, i) => (
+          {[{ label: t.calc_views, value: monthlyViews.toLocaleString(), color: "rgba(255,255,255,0.6)" }, { label: t.calc_clicks, value: monthlyClicks.toLocaleString(), color: "#a78bfa" }, { label: t.calc_trials, value: monthlyTrials.toLocaleString(), color: "#06b6d4" }, { label: t.calc_subs, value: monthlySubs.toLocaleString(), color: "#10b981" }].map((item, i) => (
             <div key={i} style={{ display: "flex", alignItems: "center", gap: 6, flex: 1, minWidth: 90 }}>
               {i > 0 && <span style={{ color: "rgba(255,255,255,0.15)", fontSize: 14 }}>→</span>}
               <div style={{ background: "rgba(255,255,255,0.03)", borderRadius: 10, padding: "12px 10px", textAlign: "center", flex: 1, border: "1px solid rgba(255,255,255,0.04)" }}>
